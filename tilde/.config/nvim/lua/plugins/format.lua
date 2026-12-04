@@ -17,11 +17,13 @@ return {
   opts = {
     formatters_by_ft = {
       bash = { "beautysh" },
-      -- cmake = { "cmake_format" },
+      cmake = { "cmakefmt" },
       -- cpp = { "clang-format" },
       -- cu = { "clang-format" },
       fortran = { "fprettify" },
       haskell = { "ormolu" },
+      json = { "prettier" },
+      jsonc = { "prettier" },
       lua = { "stylua" },
       markdown = { "prettier" },
       nix = { "alejandra" },
@@ -33,6 +35,11 @@ return {
       yaml = { "prettier" },
     },
     formatters = {
+      cmakefmt = {
+        command = "cmakefmt",
+        args = { "--stdin-path", "$FILENAME", "-" },
+        stdin = true,
+      },
       fprettify = {
         prepend_args = { "--indent=2" },
       },
