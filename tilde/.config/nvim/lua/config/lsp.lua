@@ -2,8 +2,8 @@ vim.lsp.config("*", {
   capabilities = require("cmp_nvim_lsp").default_capabilities(),
 })
 
-vim.lsp.config("neocmakelsp", {})
-vim.lsp.enable("neocmakelsp")
+vim.lsp.config("neocmake", {})
+vim.lsp.enable("neocmake")
 
 vim.lsp.config("clangd", {})
 vim.lsp.enable("clangd")
