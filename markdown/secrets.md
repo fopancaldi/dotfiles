@@ -57,6 +57,10 @@ Having the encryption algorithm in the name is not necessary since it is already
 
     ssh-copy-id -i <public_key> <username>@<server>
 
+### Remove all entries related to a machine from `.ssh/known_hosts`
+
+    ssh-keygen -R <hostname_or_ip>
+
 ## gpg
 
 ### Install
@@ -101,7 +105,8 @@ Requires an existing gpg key installed.
 
 ### Generate a new password and add metadata
 
-    pass generate <new_file_name_without_.gpg> && pass edit <new_file_name_without_.gpg>
+    pass generate <new_file_name_without_.gpg>
+    pass edit <new_file_name_without_.gpg>
 
 Run only the second command if the password is already known.
 
