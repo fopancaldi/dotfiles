@@ -1,0 +1,4 @@
+[options]
+overlay = true
+overlay_font = monospace:12
+overlay_text = $imv_current_file
