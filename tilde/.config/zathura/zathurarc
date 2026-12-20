@@ -1,7 +1,7 @@
 set adjust-open "best-fit"
 set database "null"
 #set double-click-follow false
-set font "Agave Nerd Font 10"
+set font "monospace 10"
 set guioptions ""
 set recolor-keephue true
 set recolor-reverse-video true

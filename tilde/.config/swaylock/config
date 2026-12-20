@@ -1,5 +1,5 @@
 color=000000
 daemonize
-font=Agave Nerd Font
+font=monospace
 indicator-caps-lock
 show-keyboard-layout
