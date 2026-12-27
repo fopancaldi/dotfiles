@@ -14,10 +14,7 @@
     "OfferToSaveLogins": false,
     "SearchEngines": {
       "Default": "Ecosia",
-      "Remove": [
-        "Bing",
-        "Google"
-      ]
+      "Remove": ["Bing", "Google"]
     }
   }
 }
