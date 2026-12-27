@@ -5,7 +5,8 @@ BindsTo=sway-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/kanshi
+ExecStart=/usr/bin/env kanshi
+Restart=on-failure
 
 [Install]
 WantedBy=sway-session.target

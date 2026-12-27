@@ -5,8 +5,9 @@ BindsTo=sway-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/betterbird
+ExecStart=/usr/bin/env betterbird
 Environment="XDG_CURRENT_DESKTOP=sway"
+Restart=on-failure
 
 [Install]
 WantedBy=sway-session.target

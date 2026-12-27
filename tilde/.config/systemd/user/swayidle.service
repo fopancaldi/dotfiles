@@ -5,7 +5,8 @@ BindsTo=sway-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/swayidle -w
+ExecStart=/usr/bin/env swayidle -w
+Restart=on-failure
 
 [Install]
 WantedBy=sway-session.target

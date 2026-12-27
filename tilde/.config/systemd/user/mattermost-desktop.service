@@ -5,7 +5,8 @@ BindsTo=sway-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/mattermost-desktop
+ExecStart=/usr/bin/env mattermost-desktop
+Restart=on-failure
 
 [Install]
 WantedBy=sway-session.target

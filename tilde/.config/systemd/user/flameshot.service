@@ -5,7 +5,8 @@ BindsTo=sway-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/flameshot
+ExecStart=/usr/bin/env flameshot
+Restart=on-failure
 
 [Install]
 WantedBy=sway-session.target
