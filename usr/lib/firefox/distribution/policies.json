@@ -111,13 +111,7 @@
     "SanitizeOnShutdown": true,
     "SearchEngines": {
       "Default": "Ecosia",
-      "Remove": [
-        "Bing",
-        "DuckDuckGo",
-        "Google",
-        "Qwant",
-        "Perplexity"
-      ]
+      "Remove": ["Bing", "DuckDuckGo", "Google", "Qwant", "Perplexity"]
     },
     "SerchSuggestEnabled": false,
     "UserMessaging": {
