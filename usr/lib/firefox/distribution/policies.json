@@ -23,11 +23,35 @@
         "Value": "blocked"
       }
     },
-    "AutofillddressEnabled": false,
+    "AutofillAddressEnabled": false,
     "AutofillCreditCardEnabled": false,
     "CaptivePortal": false,
     "Cookies": {
       "Behavior": "reject-foreign"
+    },
+    "Containers": {
+      "Default": [
+        {
+          "name": "Unibo - Infn",
+          "icon": "dollar",
+          "color": "red"
+        },
+        {
+          "name": "Github",
+          "icon": "chill",
+          "color": "cyan"
+        },
+        {
+          "name": "Google",
+          "icon": "fingerprint",
+          "color": "yellow"
+        },
+        {
+          "name": "Generic",
+          "icon": "circle",
+          "color": "gray"
+        }
+      ]
     },
     "DisableFirefoxAccounts": true,
     "DisableFirefoxStudies": true,
@@ -96,9 +120,6 @@
       "SponsoredSuggestions": false,
       "ImproveSuggest": false
     },
-    "GenerativeAI": {
-      "Enabled": false
-    },
     "HttpsOnlyMode": "enabled",
     "ManualAppUpdateOnly": true,
     "NetworkPrediction": false,
@@ -113,7 +134,7 @@
       "Default": "Ecosia",
       "Remove": ["Bing", "DuckDuckGo", "Google", "Qwant", "Perplexity"]
     },
-    "SerchSuggestEnabled": false,
+    "SearchSuggestEnabled": false,
     "UserMessaging": {
       "ExtensionRecommendations": false,
       "FeatureRecommendations": false,
