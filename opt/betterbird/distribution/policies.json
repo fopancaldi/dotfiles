@@ -8,6 +8,10 @@
       "minimizeonclose@rsjtdrjgfuzkfg.com": {
         "installation_mode": "normal_installed",
         "install_url": "https://addons.thunderbird.net/thunderbird/downloads/latest/minimize-on-close/latest.xpi"
+      },
+      "it-IT@dictionaries.addons.mozilla.org": {
+        "installation_mode": "normal_installed",
+        "install_url": "https://addons.thunderbird.net/thunderbird/downloads/latest/dizionario-italiano/latext.xpi"
       }
     },
     "ManualAppUpdateOnly": true,

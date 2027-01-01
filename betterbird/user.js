@@ -1,3 +1,6 @@
+user_pref("extensions.ui.dictionary.hidden", false);
+user_pref("extensions.ui.lastCategory", "addons://list/dictionary");
+user_pref("extensions.ui.locale.hidden", true);
 user_pref("mail.biff.show_tray_icon_always", true);
 user_pref("mail.closeToTray", true);
 user_pref("mail.minimizeToTray", true);
@@ -6,3 +9,4 @@ user_pref("mail.pane_config.dynamic", 2);
 user_pref("mail.shell.checkDefaultClient", false);
 user_pref("mail.startupMinimized", true);
 user_pref("mailnews.start_page.enabled", false);
+user_pref("spellchecker.dictionary", "en-US,it");
