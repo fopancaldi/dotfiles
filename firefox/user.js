@@ -13,6 +13,7 @@ user_pref("browser.urlbar.suggest.quickactions", false);
 user_pref("browser.urlbar.suggest.recentsearches", false);
 user_pref("browser.urlbar.suggest.searches", false);
 user_pref("browser.urlbar.suggest.topsites", false);
+user_pref("font.name.monospace.x-western", "DejaVu Sans Mono");
 user_pref("places.history.enabled", false);
 user_pref("privacy.history.custom", true);
 user_pref("sidebar.backupState", "{\"command\":\"\",\"panelOpen\":false,\"launcherWidth\":1,\"launcherExpanded\":false,\"launcherVisible\":true}");

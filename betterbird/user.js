@@ -1,6 +1,7 @@
 user_pref("extensions.ui.dictionary.hidden", false);
 user_pref("extensions.ui.lastCategory", "addons://list/dictionary");
 user_pref("extensions.ui.locale.hidden", true);
+user_pref("font.name.monospace.x-western", "DejaVu Sans Mono");
 user_pref("mail.biff.show_tray_icon_always", true);
 user_pref("mail.closeToTray", true);
 user_pref("mail.minimizeToTray", true);
