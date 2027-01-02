@@ -70,9 +70,9 @@ return {
         "alex",
         "prettier",
         -- Python
-        "pyright",
+        -- "pyright",
         -- linter
-        "ruff",
+        -- "ruff",
         -- Rust
         -- managed via rustup
         -- Tex
