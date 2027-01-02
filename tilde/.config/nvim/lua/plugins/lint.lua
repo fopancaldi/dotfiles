@@ -22,7 +22,7 @@ return {
       -- markdown = { "alex" },
       py = { "ruff" },
       -- rust = { "clippy" },
-      -- tex = { "vale" },
+      tex = { "vale" },
       -- yaml = { "yamllint" },
     }
 

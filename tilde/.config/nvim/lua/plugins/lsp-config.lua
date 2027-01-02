@@ -21,7 +21,6 @@ return {
         "fortls",
         "lua_ls",
         "marksman",
-        "texlab",
         "lemminx",
         "yamlls",
       },
@@ -75,11 +74,6 @@ return {
         -- "ruff",
         -- Rust
         -- managed via rustup
-        -- Tex
-        -- "texlab",
-        -- "vale", -- see https://github.com/mfussenegger/nvim-lint/issues/528
-        "latexindent",
-        "bibtex-tidy",
         -- Typst
         -- "tinymist",
         -- "prettypst",

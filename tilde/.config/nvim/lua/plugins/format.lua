@@ -17,6 +17,7 @@ return {
   opts = {
     formatters_by_ft = {
       bash = { "beautysh" },
+      bib = { "bibtex-tidy" },
       cmake = { "cmakefmt" },
       -- cpp = { "clang-format" },
       -- cu = { "clang-format" },
@@ -30,7 +31,7 @@ return {
       py = { "ruff" },
       rust = { "rustfmt" },
       sh = { "beautysh" },
-      -- texlab already handles formatting
+      tex = { "latexindent" },
       typst = { "tinymist" },
       yaml = { "prettier" },
     },
@@ -42,6 +43,9 @@ return {
       },
       fprettify = {
         prepend_args = { "--indent=2" },
+      },
+      latexindent = {
+        prepend_args = { "--local", "--cruft=build" },
       },
     },
     format_on_save = {
