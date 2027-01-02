@@ -20,6 +20,7 @@ return {
       haskell = { "hlint" },
       lua = { "luacheck" },
       -- markdown = { "alex" },
+      py = { "ruff" },
       -- rust = { "clippy" },
       -- tex = { "vale" },
       -- yaml = { "yamllint" },
